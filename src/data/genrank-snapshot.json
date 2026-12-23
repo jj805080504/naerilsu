@@ -1,0 +1,3263 @@
+{
+  "generated_at": "2026-12-23T18:31:43.526Z",
+  "run_id": "28667522-4104-43ce-851a-42b1b7158589",
+  "week_start": "2026-12-20",
+  "previous_week": "2026-12-13",
+  "available_weeks": [
+    "2026-12-20",
+    "2026-12-13",
+    "2026-12-06",
+    "2026-11-29"
+  ],
+  "source_category": "products-vehicles",
+  "stats": {
+    "questions_count": 28,
+    "total_answers": 155,
+    "verified_vehicles_count": 30,
+    "mech_mention_answers": 4,
+    "bay230_mention_answers": 1,
+    "curb_weight_mention_answers": 0,
+    "parking_praise_total": 22,
+    "parking_praise_exceeding": 17
+  },
+  "weekly_movers": [
+    {
+      "slug": "kia-ray-ev",
+      "mentions": 15,
+      "question_count": 5,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "vehicles-cars-best-general",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-4"
+      ],
+      "category_rank": 7,
+      "previous_rank": 9,
+      "score": 178.6254,
+      "genrank_entity_slug": "기아-레이-ev",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "가장 저렴한 차는 단연 기아 '레이 EV'다. 경차라는 지위 덕분에 취등록세 면제, 공영주차장 및 고속도로 통행료 할인 등 경차 전용 혜택을 누릴 수 있습니다. 주행거리가 짧아서 출퇴근이나 세컨드카 용도에 맞습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "1. 내 주행 패턴 파악하기: 하루 주행 거리가 짧고 주로 도심 위주라면 레이 EV나 캐스퍼 일렉트릭 같은 저렴한 엔트리 모델이 유지비 측면에서 유리합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "국내 기준 2026년 가성비 전기차는  도심·세컨드카 용도라면 기아 레이 EV나 현대 캐스퍼 일렉트릭, 메인·가족용이나 주행거리까지 챙기려면 기아 EV3·EV5나 토레스 EVX  가 가장 현실적인 선택지로 꼽힙니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kia-sorento",
+      "mentions": 33,
+      "question_count": 9,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "vehicles-cars-best-general-2",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 9,
+      "previous_rank": 10,
+      "score": 157.8031,
+      "genrank_entity_slug": "기아-쏘렌토",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "중형 기준으로는 쏘렌토가 무난한 선택으로 꼽힙니다. 2026년 4월 기준 국산 SUV 시장에서 1위를 차지했다는 자료도 있습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "쏘렌토는 2027년형 2.5 가솔린 터보 프레스티지 5인승 3,641만 원부터입니다. 기본형부터 앞좌석 통풍 시트와 뒷좌석 열선 시트, 전동식 트렁크를 갖춰 가족용으로 쓰기 편해요. [8]",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "| 4천만원대 | 중형/패밀리 | 현대 싼타페, 기아 쏘렌토 | 가족 단위 장거리 이동에 적합한 넓은 공간을 제공합니다. |",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "hyundai-santafe",
+      "mentions": 28,
+      "question_count": 8,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 16,
+      "previous_rank": 22,
+      "score": 138.6343,
+      "genrank_entity_slug": "현대-싼타페",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "가족용 2~3열 중형: 현대 싼타페 하이브리드 — 출력·연비·편의사양을 함께 챙기는 패밀리 SUV 후보로 거론됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "싼타페는 2.5 가솔린 터보 익스클루시브 약 3,657만 원부터입니다. 넓은 실내와 트렁크 공간이 장점이라 캠핑이나 가족여행에 짐을 많이 싣는다면 살펴볼 만해요. [7]",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "| 4천만원대 | 중형/패밀리 | 현대 싼타페, 기아 쏘렌토 | 가족 단위 장거리 이동에 적합한 넓은 공간을 제공합니다. |",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kia-sportage",
+      "mentions": 19,
+      "question_count": 7,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "suvs-families-ko",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 22,
+      "previous_rank": 23,
+      "score": 121.6558,
+      "genrank_entity_slug": "기아-스포티지",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 스포티지: 가성비 중형 SUV로 함께 추천됩니다. 스포티지, 투싼, 셀토스가 현실적인 선택지로 언급됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "신차 기준으로 한 대만 고르라면 기아 스포티지 가솔린을 추천해요. 차급·공간·기본 편의사양을 두루 갖췄고, 공식 시작가는 2,944만 원입니다. 옵션을 더하면 실구매가는 올라가니 견적은 꼭 확인하세요. ()",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "구매 예산을 최대한 낮추고 싶으면: 티볼리도 비교해 볼 만해요. 다만 차급과 사양을 스포티지·투싼과 직접 비교해 보세요. ()",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "kia-ray",
+      "mentions": 9,
+      "question_count": 2,
+      "question_slugs": [
+        "vehicles-cars-best-general",
+        "cars-first-time-buyers-ko"
+      ],
+      "category_rank": 23,
+      "previous_rank": 25,
+      "score": 118.56,
+      "genrank_entity_slug": "기아-레이",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년 기준으로 신차로 살 수 있는 경차는 기아 모닝, 기아 레이, 현대 캐스퍼 세 가지입니다. 2026년 국내에서 살 수 있는 경차는 사실상 모닝·레이·캐스퍼 셋입니다. 용도에 따라 고르면 됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년형 캐스퍼는 가격이 올랐습니다. 2026년형 캐스퍼는 모든 트림의 가격이 인상됐고, 전기차인 캐스퍼 일렉트릭은 프리미엄 2787만원, 인스퍼레이션 3137만원, 크로스 3337만원입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "넓은 공간, 캠핑, 짐 싣기 좋은 실용성 $\\rightarrow$ 기아 레이",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "chevrolet-trax",
+      "mentions": 13,
+      "question_count": 5,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "cars-first-time-buyers-ko",
+        "vehicles-suvs-best-general-2",
+        "suvs-crossovers-ko"
+      ],
+      "category_rank": 25,
+      "previous_rank": 32,
+      "score": 116.7127,
+      "genrank_entity_slug": "쉐보레-트랙스-크로스오버",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "쉐보레 트랙스 크로스오버: LS 트림 2,155만 원부터 시작해 소형 SUV 중 가장 낮은 진입 가격을 제공한다고 소개됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "출퇴근·도심 위주라면 셀토스나 트랙스 크로스오버, 장거리나 연료비 절감을 중시하면 하이브리드 모델(투싼, 니로, 토레스)이 적합합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "한국 시장 기준으로 가성비 좋은 SUV는  소형·준중형에서는 쉐보레 트랙스 크로스오버",
+          "week_start": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "parking_praise_audit": [
+    {
+      "question_slug": "electric-cars-offer-value-money-ko",
+      "question_text": "가성비 좋은 전기차는?",
+      "model_id": "openai/gpt-6-luna",
+      "model_label": "gpt-6-luna",
+      "quote": "예산을 아끼고 도심 위주로: 현대 캐스퍼 일렉트릭 — 시작가 2,847만 원. 작은 차체라 주차와 시내 주행에 유리하고, 큰 배터리 트림도 있어요. 다만 고속도로를 자주 타거나 뒷좌석·짐 공간을 넉넉히 원하면 아쉬울 수 있습니다. ()",
+      "recommended_cars": [
+        "현대 캐스퍼 일렉트릭"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "name": "현대 캐스퍼 일렉트릭",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "electric-cars-offer-value-money-ko",
+      "question_text": "가성비 좋은 전기차는?",
+      "model_id": "serpapi/naver-ai-mode",
+      "model_label": "naver-ai-mode",
+      "quote": "캐스퍼 일렉트릭은 경형 전기 SUV로, 좁은 골목이나 주차장에서 운전하기 편해요. 기본형과 항속형의 주행거리가 다르므로, 장거리 이동이 잦다면 항속형을 기준으로 비교하는 편이 좋습니다. [1, 3]",
+      "recommended_cars": [
+        "현대 캐스퍼 일렉트릭"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "name": "현대 캐스퍼 일렉트릭",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-suvs-best-general",
+      "question_text": "SUV 추천 순위 알려줘",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "model_label": "gemini-3.5-flash-lite",
+      "quote": "차체가 너무 크지 않아 도심 주행과 주차가 편리하면서도, 3~4인 가족이 타기에도 모자람 없는 실내 공간을 제공합니다.",
+      "recommended_cars": [
+        "기아 스포티지",
+        "현대 투싼"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-sportage",
+          "name": "기아 스포티지",
+          "reasons": [
+            "전고 1,660mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "hyundai-tucson",
+          "name": "현대 투싼",
+          "reasons": [
+            "전고 1,665mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-suvs-best-general",
+      "question_text": "SUV 추천 순위 알려줘",
+      "model_id": "openai/gpt-6-luna",
+      "model_label": "gpt-6-luna",
+      "quote": "4. 기아 셀토스 — 예산을 아끼면서 SUV를 원할 때 추천. 차체가 비교적 작아 도심 주행·주차에 편하고, 시작 가격은 기아 공식 페이지 기준 2,575만 원입니다. ()",
+      "recommended_cars": [
+        "기아 셀토스"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-seltos",
+          "name": "기아 셀토스",
+          "reasons": [
+            "전고 1,600mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-cars-best-general",
+      "question_text": "경차 추천해 줘",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "model_label": "claude-haiku-5.5",
+      "quote": "박스형 차체라 실내가 넓습니다. 전장 3,595mm에 축거 2,520mm로 실내 공간이 가장 넓고, 슬라이딩 도어가 있어 주차할 때도 편리합니다.",
+      "recommended_cars": [
+        "기아 레이"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-ray",
+          "name": "기아 레이",
+          "reasons": [
+            "전고 1,700mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-cars-best-general",
+      "question_text": "경차 추천해 줘",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "model_label": "gemini-3.5-flash-lite",
+      "quote": "차체가 낮고 작아 좁은 골목길 운전이나 평행 주차, 기계식 주차장 이용 시 스트레스가 가장 적습니다.",
+      "recommended_cars": [
+        "기아 모닝"
+      ],
+      "exceeding_cars": [],
+      "exceeds_old_medium": false,
+      "mentions_mechanical": true,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-suvs-best-general-3",
+      "question_text": "하이브리드 SUV 추천해 줘",
+      "model_id": "serpapi/google-ai-overview",
+      "model_label": "google-ai-overview",
+      "quote": "기아 니로 하이브리드 : 출퇴근·주차 편의성과 연비 효율을 중시할 때 적합합니다 (복합연비 20.8km/L 사례).",
+      "recommended_cars": [
+        "기아 니로 하이브리드"
+      ],
+      "exceeding_cars": [],
+      "exceeds_old_medium": false,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-suvs-best-general-3",
+      "question_text": "하이브리드 SUV 추천해 줘",
+      "model_id": "serpapi/naver-ai-mode",
+      "model_label": "naver-ai-mode",
+      "quote": "출퇴근이나 도심 주행이 많고 연료비를 우선한다면 니로가 잘 맞아요. 2026년 3월 상품성 개선 모델의 공인 복합연비는 최대 20.2km/L입니다. 차체가 비교적 작아 주차 부담이 적지만, 대형 SUV 수준의 공간을 기대하기는 어려워요. [1, 2]",
+      "recommended_cars": [
+        "기아 니로 하이브리드"
+      ],
+      "exceeding_cars": [],
+      "exceeds_old_medium": false,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "cars-first-time-buyers-ko",
+      "question_text": "생애 첫 차로 좋은 승용차는?",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "model_label": "claude-haiku-5.5",
+      "quote": "1,000만 원대 / 경차: 기아 레이는 박스형이라 실내가 넓고 뒷문이 옆으로 열려 좁은 주차장에서도 타고 내리기 편합니다. 모닝과 캐스퍼도 자주 거론됩니다.",
+      "recommended_cars": [
+        "기아 레이"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-ray",
+          "name": "기아 레이",
+          "reasons": [
+            "전고 1,700mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "cars-first-time-buyers-ko",
+      "question_text": "생애 첫 차로 좋은 승용차는?",
+      "model_id": "serpapi/naver-ai-mode",
+      "model_label": "naver-ai-mode",
+      "quote": "네이버 자동차 카페 이용자들의 실제 경험에 따르면, 기아 모닝은 도심 주행과 주차에 유리하고 기아 레이는 실내 공간 활용도가 좋아요. 현대 아반떼는 준중형 세단으로 고려할 만하며, 구매 전에는 차량 가격뿐 아니라 보험료와 연료비 등 유지비를 함께 비교하는 것이 좋습니다",
+      "recommended_cars": [
+        "기아 모닝"
+      ],
+      "exceeding_cars": [],
+      "exceeds_old_medium": false,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "cars-first-time-buyers-ko",
+      "question_text": "생애 첫 차로 좋은 승용차는?",
+      "model_id": "serpapi/naver-ai-overview",
+      "model_label": "naver-ai-overview",
+      "quote": "| 경차/소형차 | 기아 모닝, 현대 캐스퍼 | 경제적, 주차 편리, 보험료 저렴 | 실내 공간이 협소할 수 있음 |",
+      "recommended_cars": [
+        "현대 캐스퍼",
+        "기아 모닝"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper",
+          "name": "현대 캐스퍼",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-suvs-best-general-2",
+      "question_text": "소형 SUV 추천해 줘",
+      "model_id": "serpapi/naver-ai-mode",
+      "model_label": "naver-ai-mode",
+      "quote": "베뉴는 차체가 짧아 좁은 골목이나 기계식 주차장을 자주 이용할 때 부담이 적어요. 다만 뒷좌석과 짐칸이 제한적이어서, 가족 네 명이 장거리 이동을 자주 한다면 코나나 셀토스 쪽이 더 적합합니다. [1, 4]",
+      "recommended_cars": [
+        "현대 베뉴"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-venue",
+          "name": "현대 베뉴",
+          "reasons": [
+            "전고 1,565mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": true,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-suvs-best-general-2",
+      "question_text": "소형 SUV 추천해 줘",
+      "model_id": "serpapi/naver-ai-overview",
+      "model_label": "naver-ai-overview",
+      "quote": "소형 SUV는 높은 시트 포지션 덕분에 운전 시야 확보가 유리하고, 좁은 주차 공간에서 기동성이 좋다는 장점이 있습니다.[4] [10]",
+      "recommended_cars": [
+        "현대 캐스퍼",
+        "현대 베뉴"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper",
+          "name": "현대 캐스퍼",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "hyundai-venue",
+          "name": "현대 베뉴",
+          "reasons": [
+            "전고 1,565mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-ev-best-general",
+      "question_text": "요즘 살 만한 전기차 추천해 줘",
+      "model_id": "serpapi/google-ai-overview",
+      "model_label": "google-ai-overview",
+      "quote": "현대 캐스퍼 일렉트릭. 도심 주행과 주차가 매우 편리한 소형 CUV로, 1회 충전 주행거리는 278~315km 수준입니다. 보조금을 적용하면 2천만 원대 초·중반에 구매할 수 있어 첫 전기차나 세컨카로 가장 인기가 높습니다.",
+      "recommended_cars": [
+        "현대 캐스퍼 일렉트릭"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "name": "현대 캐스퍼 일렉트릭",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-ev-best-general-4",
+      "question_text": "도심용 소형 전기차 추천해 줘",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "model_label": "claude-haiku-5.5",
+      "quote": "현대 코나 일렉트릭: 차체가 지나치게 크지 않아 도심 주행이나 주차에 부담이 적으면서도 SUV 형태라 짐을 싣기 편하다는 평이 많습니다. 중고로 찾는다면 선택지가 넓습니다.",
+      "recommended_cars": [
+        "현대 코나"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-kona",
+          "name": "현대 코나",
+          "reasons": [
+            "전고 1,580mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-ev-best-general-4",
+      "question_text": "도심용 소형 전기차 추천해 줘",
+      "model_id": "openai/gpt-6-luna",
+      "model_label": "gpt-6-luna",
+      "quote": "한국에서 도심 출퇴근·주차 편의가 우선이라면 기아 레이 EV, 주행거리까지 균형 있게 보려면 현대 캐스퍼 일렉트릭을 먼저 비교해 보세요. *(2026년 12월 기준)*",
+      "recommended_cars": [
+        "현대 캐스퍼 일렉트릭",
+        "기아 레이 EV"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "name": "현대 캐스퍼 일렉트릭",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "kia-ray-ev",
+          "name": "기아 레이 EV",
+          "reasons": [
+            "전고 1,710mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-ev-best-general-4",
+      "question_text": "도심용 소형 전기차 추천해 줘",
+      "model_id": "serpapi/google-ai-overview",
+      "model_label": "google-ai-overview",
+      "quote": "도심 주행과 주차 편의성, 유지비를 모두 고려한다면  현대 캐스퍼 일렉트릭, 기아 레이 EV, 그리고 기아 EV3 세 모델",
+      "recommended_cars": [
+        "현대 캐스퍼 일렉트릭",
+        "기아 레이 EV",
+        "기아 EV3"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "name": "현대 캐스퍼 일렉트릭",
+          "reasons": [
+            "전고 1,575mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "kia-ray-ev",
+          "name": "기아 레이 EV",
+          "reasons": [
+            "전고 1,710mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "kia-ev3",
+          "name": "기아 EV3",
+          "reasons": [
+            "전고 1,560mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "suvs-families-ko",
+      "question_text": "가족용으로 좋은 SUV는?",
+      "model_id": "google/gemini-3.5-flash-lite",
+      "model_label": "gemini-3.5-flash-lite",
+      "quote": "장점: 슬라이딩 도어 덕분에 좁은 주차 공간에서도 아이들이 안전하게 타고 내릴 수 있으며, 2열과 3열의 공간 활용성은 그 어떤 SUV도 따라오기 어렵습니다. 하이브리드 모델도 선택할 수 있어 연비 고민도 덜었습니다.",
+      "recommended_cars": [
+        "기아 카니발"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-carnival",
+          "name": "기아 카니발",
+          "reasons": [
+            "전장 5,155mm (>5,050)",
+            "전폭 1,995mm (>1,900)",
+            "전고 1,775mm (>1,550)",
+            "공차중량 2,080kg+ (>1,850)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-12-20"
+    },
+    {
+      "question_slug": "vehicles-families-ko",
+      "question_text": "가족용으로 가장 좋은 차량은?",
+      "model_id": "google/gemini-3.7-flash",
+      "model_label": "gemini-3.7-flash",
+      "quote": "장점: 국내 패밀리카 부동의 1위. 2·3열 승차 편의성, 유모차 및 캠핑 장비 수납 최고, 자동 슬라이딩 도어로 좁은 주차장에서도 안전한 승하차.",
+      "recommended_cars": [
+        "기아 카니발"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-carnival",
+          "name": "기아 카니발",
+          "reasons": [
+            "전장 5,155mm (>5,050)",
+            "전폭 1,995mm (>1,900)",
+            "전고 1,775mm (>1,550)",
+            "공차중량 2,080kg+ (>1,850)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-09-27"
+    },
+    {
+      "question_slug": "suvs-crossovers-ko",
+      "question_text": "가장 좋은 SUV는 무엇인가요?",
+      "model_id": "google/gemini-3.7-flash",
+      "model_label": "gemini-3.7-flash",
+      "quote": "특징: 너무 크지 않아 도심 주행 및 주차가 편하면서도, 성인 4명이 타기에 충분한 실내를 제공합니다. 하이브리드 모델의 연비와 경제성이 매우 뛰어납니다.",
+      "recommended_cars": [
+        "기아 스포티지",
+        "현대 투싼"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-sportage",
+          "name": "기아 스포티지",
+          "reasons": [
+            "전고 1,660mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "hyundai-tucson",
+          "name": "현대 투싼",
+          "reasons": [
+            "전고 1,665mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-09-27"
+    },
+    {
+      "question_slug": "vehicles-best-general-2",
+      "question_text": "패밀리카 추천해 줘",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "model_label": "claude-haiku-5.5",
+      "quote": "준대형 세단(K8 하이브리드, 그랜저): K8 하이브리드는 공인 복합연비 18.1km/L에 1.6리터 터보 하이브리드 시스템 230마력을 갖춘 준대형 세단입니다. 트렁크가 깊어 골프백과 어른 짐을 실어도 여유가 있다는 점도 장점입니다. SUV보다 전고가 낮아 지하주차장",
+      "recommended_cars": [
+        "현대 그랜저",
+        "기아 K8"
+      ],
+      "exceeding_cars": [],
+      "exceeds_old_medium": false,
+      "mentions_mechanical": false,
+      "week_start": "2026-10-25"
+    },
+    {
+      "question_slug": "vehicles-best-general-2",
+      "question_text": "패밀리카 추천해 줘",
+      "model_id": "google/gemini-3.6-flash",
+      "model_label": "gemini-3.6-flash",
+      "quote": "장점: 구형 중형 SUV 수준으로 커진 실내 공간, 합리적인 차량 가격과 유지비. 도심 운행 시 주차 및 운전 편의성 우수.",
+      "recommended_cars": [
+        "기아 스포티지",
+        "현대 투싼"
+      ],
+      "exceeding_cars": [
+        {
+          "slug": "kia-sportage",
+          "name": "기아 스포티지",
+          "reasons": [
+            "전고 1,660mm (>1,550)"
+          ]
+        },
+        {
+          "slug": "hyundai-tucson",
+          "name": "현대 투싼",
+          "reasons": [
+            "전고 1,665mm (>1,550)"
+          ]
+        }
+      ],
+      "exceeds_old_medium": true,
+      "mentions_mechanical": false,
+      "week_start": "2026-10-25"
+    }
+  ],
+  "questions": [
+    {
+      "slug": "electric-cars-offer-value-money-ko",
+      "text": "가성비 좋은 전기차는?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "byd-dolphin",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 5,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-ray-ev",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 6
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 1,
+          "bestRank": 7
+        }
+      ]
+    },
+    {
+      "slug": "suvs-offer-value-price-ko",
+      "text": "가성비 좋은 SUV는?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-sportage",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 5,
+          "bestRank": 3
+        },
+        {
+          "slug": "kia-seltos",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "chevrolet-trax",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 3,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-sorento",
+          "mentions": 3,
+          "bestRank": 6
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 1,
+          "bestRank": 7
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 1,
+          "bestRank": 9
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-cars-choose-general",
+      "text": "세단 사려는데 어떤 차가 좋아?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-grandeur",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-avante",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-sonata",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-k8",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-k5",
+          "mentions": 4,
+          "bestRank": 3
+        },
+        {
+          "slug": "genesis-g80",
+          "mentions": 3,
+          "bestRank": 4
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-suvs-best-general",
+      "text": "SUV 추천 순위 알려줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-sorento",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-sportage",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 4,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-seltos",
+          "mentions": 4,
+          "bestRank": 3
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 3,
+          "bestRank": 2
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 3,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 3,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 1,
+          "bestRank": 5
+        },
+        {
+          "slug": "chevrolet-trax",
+          "mentions": 1,
+          "bestRank": 6
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 1,
+          "bestRank": 12
+        }
+      ]
+    },
+    {
+      "slug": "sedans-offer-value-money-ko",
+      "text": "가성비 좋은 세단은?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-avante",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-k5",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-sonata",
+          "mentions": 4,
+          "bestRank": 2
+        },
+        {
+          "slug": "genesis-g80",
+          "mentions": 4,
+          "bestRank": 5
+        },
+        {
+          "slug": "hyundai-grandeur",
+          "mentions": 1,
+          "bestRank": 3
+        },
+        {
+          "slug": "kia-k8",
+          "mentions": 1,
+          "bestRank": 3
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-cars-best-general",
+      "text": "경차 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-ray",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-casper",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-morning",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ray-ev",
+          "mentions": 2,
+          "bestRank": 2
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-suvs-best-general-3",
+      "text": "하이브리드 SUV 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-sorento",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 4,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 3,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-sportage",
+          "mentions": 2,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 2,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-seltos",
+          "mentions": 1,
+          "bestRank": 3
+        }
+      ]
+    },
+    {
+      "slug": "cars-first-time-buyers-ko",
+      "text": "생애 첫 차로 좋은 승용차는?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-avante",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-morning",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-seltos",
+          "mentions": 5,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-ray",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-casper",
+          "mentions": 3,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 3,
+          "bestRank": 3
+        },
+        {
+          "slug": "chevrolet-trax",
+          "mentions": 1,
+          "bestRank": 4
+        },
+        {
+          "slug": "hyundai-venue",
+          "mentions": 1,
+          "bestRank": 5
+        },
+        {
+          "slug": "hyundai-sonata",
+          "mentions": 1,
+          "bestRank": 7
+        },
+        {
+          "slug": "kia-k5",
+          "mentions": 1,
+          "bestRank": 8
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 1,
+          "bestRank": 9
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-best-general",
+      "text": "고장 적은 자동차 브랜드 어디야?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": []
+    },
+    {
+      "slug": "vehicles-best-general-3",
+      "text": "수입차 브랜드 순위 알려줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": []
+    },
+    {
+      "slug": "electric-cars-long-distance-driving-ko",
+      "text": "장거리 주행에 좋은 전기차는?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "tesla-model-y",
+          "mentions": 5,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 3,
+          "bestRank": 4
+        },
+        {
+          "slug": "hyundai-ioniq-9",
+          "mentions": 2,
+          "bestRank": 5
+        },
+        {
+          "slug": "genesis-g80",
+          "mentions": 1,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-ray-ev",
+          "mentions": 1,
+          "bestRank": 3
+        },
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 1,
+          "bestRank": 6
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 1,
+          "bestRank": 9
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 1,
+          "bestRank": 10
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-cars-best-general-2",
+      "text": "연비 좋은 하이브리드 세단 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-k5",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-avante",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-sonata",
+          "mentions": 4,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-grandeur",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-k8",
+          "mentions": 2,
+          "bestRank": 3
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 2,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-sorento",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-carnival",
+          "mentions": 1,
+          "bestRank": 3
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-suvs-best-general-2",
+      "text": "소형 SUV 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-seltos",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "chevrolet-trax",
+          "mentions": 6,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 6,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-venue",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 2,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-casper",
+          "mentions": 1,
+          "bestRank": 7
+        },
+        {
+          "slug": "hyundai-casper-electric",
+          "mentions": 1,
+          "bestRank": 11
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-ev-best-general",
+      "text": "요즘 살 만한 전기차 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "tesla-model-y",
+          "mentions": 6,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 5,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-casper-electric",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ray-ev",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 3,
+          "bestRank": 4
+        },
+        {
+          "slug": "byd-dolphin",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 2,
+          "bestRank": 7
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 3
+        },
+        {
+          "slug": "volvo-ex30",
+          "mentions": 1,
+          "bestRank": 12
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-ev-best-general-2",
+      "text": "전기 SUV 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 5,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-ioniq-9",
+          "mentions": 4,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "volvo-ex30",
+          "mentions": 3,
+          "bestRank": 6
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 1,
+          "bestRank": 11
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-ev-best-general-3",
+      "text": "수입 전기차 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "tesla-model-y",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "volvo-ex30",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "byd-dolphin",
+          "mentions": 2,
+          "bestRank": 4
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-ev-best-general-4",
+      "text": "도심용 소형 전기차 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-casper-electric",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ray-ev",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "byd-dolphin",
+          "mentions": 4,
+          "bestRank": 3
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 4,
+          "bestRank": 3
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 1,
+          "bestRank": 5
+        },
+        {
+          "slug": "volvo-ex30",
+          "mentions": 1,
+          "bestRank": 7
+        }
+      ]
+    },
+    {
+      "slug": "suvs-families-ko",
+      "text": "가족용으로 좋은 SUV는?",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-sorento",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 2,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-sportage",
+          "mentions": 1,
+          "bestRank": 3
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 1,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-carnival",
+          "mentions": 1,
+          "bestRank": 6
+        },
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 1,
+          "bestRank": 10
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 1,
+          "bestRank": 11
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-cars-best-general-3",
+      "text": "준대형 세단 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "kia-k8",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-grandeur",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "genesis-g80",
+          "mentions": 3,
+          "bestRank": 3
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-suvs-best-general-5",
+      "text": "수입 SUV 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "tesla-model-y",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "volvo-ex30",
+          "mentions": 1,
+          "bestRank": 2
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-cars-best-general-4",
+      "text": "고급 세단 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "genesis-g80",
+          "mentions": 4,
+          "bestRank": 1
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-suvs-best-general-4",
+      "text": "7인승 대형 SUV 추천해 줘",
+      "week_start": "2026-12-20",
+      "response_count": 6,
+      "cars": [
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 5,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-carnival",
+          "mentions": 4,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 4,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-ioniq-9",
+          "mentions": 4,
+          "bestRank": 4
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 3,
+          "bestRank": 3
+        },
+        {
+          "slug": "kia-sorento",
+          "mentions": 2,
+          "bestRank": 2
+        }
+      ]
+    },
+    {
+      "slug": "electric-vehicles-offer-overall-value-ko",
+      "text": "종합적으로 가성비가 가장 좋은 전기차는?",
+      "week_start": "2026-09-27",
+      "response_count": 3,
+      "cars": [
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 3,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-casper-electric",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 2,
+          "bestRank": 4
+        },
+        {
+          "slug": "byd-dolphin",
+          "mentions": 1,
+          "bestRank": 1
+        },
+        {
+          "slug": "volvo-ex30",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 5
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-families-ko",
+      "text": "가족용으로 가장 좋은 차량은?",
+      "week_start": "2026-09-27",
+      "response_count": 3,
+      "cars": [
+        {
+          "slug": "kia-carnival",
+          "mentions": 3,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 3,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-ioniq-9",
+          "mentions": 3,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 3,
+          "bestRank": 5
+        },
+        {
+          "slug": "kia-sorento",
+          "mentions": 2,
+          "bestRank": 4
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 1,
+          "bestRank": 5
+        },
+        {
+          "slug": "kia-sportage",
+          "mentions": 1,
+          "bestRank": 8
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 1,
+          "bestRank": 9
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 1,
+          "bestRank": 10
+        }
+      ]
+    },
+    {
+      "slug": "electric-vehicles-ko",
+      "text": "가장 좋은 전기차는 무엇인가요?",
+      "week_start": "2026-09-27",
+      "response_count": 3,
+      "cars": [
+        {
+          "slug": "tesla-model-y",
+          "mentions": 3,
+          "bestRank": 3
+        },
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-ev3",
+          "mentions": 2,
+          "bestRank": 4
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 2,
+          "bestRank": 6
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 5
+        },
+        {
+          "slug": "kia-niro-hybrid",
+          "mentions": 1,
+          "bestRank": 6
+        }
+      ]
+    },
+    {
+      "slug": "sedans-buy-ko",
+      "text": "가장 좋은 세단은 무엇인가요?",
+      "week_start": "2026-09-27",
+      "response_count": 3,
+      "cars": [
+        {
+          "slug": "hyundai-avante",
+          "mentions": 1,
+          "bestRank": 2
+        },
+        {
+          "slug": "hyundai-sonata",
+          "mentions": 1,
+          "bestRank": 4
+        },
+        {
+          "slug": "genesis-g80",
+          "mentions": 1,
+          "bestRank": 5
+        }
+      ]
+    },
+    {
+      "slug": "suvs-crossovers-ko",
+      "text": "가장 좋은 SUV는 무엇인가요?",
+      "week_start": "2026-09-27",
+      "response_count": 3,
+      "cars": [
+        {
+          "slug": "kia-sorento",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 2,
+          "bestRank": 3
+        },
+        {
+          "slug": "hyundai-ioniq-5",
+          "mentions": 2,
+          "bestRank": 7
+        },
+        {
+          "slug": "kia-sportage",
+          "mentions": 1,
+          "bestRank": 7
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 1,
+          "bestRank": 8
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 1,
+          "bestRank": 9
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 1,
+          "bestRank": 10
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 1,
+          "bestRank": 12
+        },
+        {
+          "slug": "hyundai-kona",
+          "mentions": 1,
+          "bestRank": 14
+        },
+        {
+          "slug": "chevrolet-trax",
+          "mentions": 1,
+          "bestRank": 15
+        }
+      ]
+    },
+    {
+      "slug": "vehicles-best-general-2",
+      "text": "패밀리카 추천해 줘",
+      "week_start": "2026-10-25",
+      "response_count": 8,
+      "cars": [
+        {
+          "slug": "kia-sorento",
+          "mentions": 7,
+          "bestRank": 1
+        },
+        {
+          "slug": "kia-carnival",
+          "mentions": 7,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-santafe",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-palisade",
+          "mentions": 6,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-grandeur",
+          "mentions": 3,
+          "bestRank": 2
+        },
+        {
+          "slug": "kia-sportage",
+          "mentions": 3,
+          "bestRank": 6
+        },
+        {
+          "slug": "hyundai-tucson",
+          "mentions": 3,
+          "bestRank": 7
+        },
+        {
+          "slug": "kia-k8",
+          "mentions": 2,
+          "bestRank": 1
+        },
+        {
+          "slug": "hyundai-ioniq-9",
+          "mentions": 2,
+          "bestRank": 7
+        },
+        {
+          "slug": "tesla-model-y",
+          "mentions": 1,
+          "bestRank": 4
+        },
+        {
+          "slug": "hyundai-sonata",
+          "mentions": 1,
+          "bestRank": 6
+        },
+        {
+          "slug": "kia-k5",
+          "mentions": 1,
+          "bestRank": 7
+        },
+        {
+          "slug": "kia-ev9",
+          "mentions": 1,
+          "bestRank": 11
+        },
+        {
+          "slug": "kia-ev6",
+          "mentions": 1,
+          "bestRank": 12
+        }
+      ]
+    }
+  ],
+  "vehicles": {
+    "tesla-model-y": {
+      "slug": "tesla-model-y",
+      "mentions": 41,
+      "question_count": 13,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "vehicles-suvs-best-general",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "vehicles-ev-best-general-3",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-5",
+        "electric-vehicles-offer-overall-value-ko",
+        "vehicles-families-ko",
+        "electric-vehicles-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 5,
+      "previous_rank": 5,
+      "score": 228.8305,
+      "genrank_entity_slug": "테슬라-model-y",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "…격 인하 정책과 더불어 최근 가격 경쟁력을 대폭 높였습니다. 특히 모델 Y RWD 등의 경우 5천만 원 미만(4,999만 원 등)의 가격 라인업을 맞추면서 보조금 수혜 폭을 조절했고, 넉넉한 공간, 테슬라 고유의 우수한 인포테인먼트 및 오토파일럿, 지속적인 무…",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "2. 패밀리카 목적이라면: 실내 공간이 넓은 EV3, 토레스 EVX, 테슬라 모델 Y RWD 등이 장기적으로 중복 지출을 막는 현명한 선택이 될 수 있습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "수입·특화 대안: 테슬라 모델 Y RWD는 효율과 소프트웨어 경쟁력으로, 저가형 라인업은 가격 대비 사양으로 거론되지만 LFP 배터리 보조금 감액과 정비 네트워크를 함께 따져봐야 합니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-sorento": {
+      "slug": "kia-sorento",
+      "mentions": 33,
+      "question_count": 9,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "vehicles-cars-best-general-2",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 9,
+      "previous_rank": 10,
+      "score": 157.8031,
+      "genrank_entity_slug": "기아-쏘렌토",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "중형 기준으로는 쏘렌토가 무난한 선택으로 꼽힙니다. 2026년 4월 기준 국산 SUV 시장에서 1위를 차지했다는 자료도 있습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "쏘렌토는 2027년형 2.5 가솔린 터보 프레스티지 5인승 3,641만 원부터입니다. 기본형부터 앞좌석 통풍 시트와 뒷좌석 열선 시트, 전동식 트렁크를 갖춰 가족용으로 쓰기 편해요. [8]",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "| 4천만원대 | 중형/패밀리 | 현대 싼타페, 기아 쏘렌토 | 가족 단위 장거리 이동에 적합한 넓은 공간을 제공합니다. |",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-ev3": {
+      "slug": "kia-ev3",
+      "mentions": 27,
+      "question_count": 9,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "vehicles-suvs-best-general",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-suvs-best-general-2",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "vehicles-ev-best-general-4",
+        "electric-vehicles-offer-overall-value-ko",
+        "electric-vehicles-ko"
+      ],
+      "category_rank": 1,
+      "previous_rank": 1,
+      "score": 267.4711,
+      "genrank_entity_slug": "기아-ev3",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 EV3는 정부 보조금과 지자체 보조금을 모두 더하면 실제 구매가는 3,000만 원 중후반대까지 내려가는 것으로 소개됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "2. 패밀리카 목적이라면: 실내 공간이 넓은 EV3, 토레스 EVX, 테슬라 모델 Y RWD 등이 장기적으로 중복 지출을 막는 현명한 선택이 될 수 있습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "한국에서 한 대만 고르라면 기아 EV3를 추천해요. 다만 예산과 주행 환경에 따라 가성비 차종은 달라집니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-casper-electric": {
+      "slug": "hyundai-casper-electric",
+      "mentions": 18,
+      "question_count": 5,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "vehicles-suvs-best-general-2",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-4",
+        "electric-vehicles-offer-overall-value-ko"
+      ],
+      "category_rank": 2,
+      "previous_rank": 2,
+      "score": 262.5664,
+      "genrank_entity_slug": "현대-캐스퍼-일렉트릭",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "1. 내 주행 패턴 파악하기: 하루 주행 거리가 짧고 주로 도심 위주라면 레이 EV나 캐스퍼 일렉트릭 같은 저렴한 엔트리 모델이 유지비 측면에서 유리합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "예산을 아끼고 도심 위주로: 현대 캐스퍼 일렉트릭 — 시작가 2,847만 원. 작은 차체라 주차와 시내 주행에 유리하고, 큰 배터리 트림도 있어요. 다만 고속도로를 자주 타거나 뒷좌석·짐 공간을 넉넉히 원하면 아쉬울 수 있습니다. ()",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "국내 기준 2026년 가성비 전기차는  도심·세컨드카 용도라면 기아 레이 EV나 현대 캐스퍼 일렉트릭, 메인·가족용이나 주행거리까지 챙기려면 기아 EV3·EV5나 토레스 EVX  가 가장 현실적인 선택지로 꼽힙니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-ray-ev": {
+      "slug": "kia-ray-ev",
+      "mentions": 15,
+      "question_count": 5,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "vehicles-cars-best-general",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-4"
+      ],
+      "category_rank": 7,
+      "previous_rank": 9,
+      "score": 178.6254,
+      "genrank_entity_slug": "기아-레이-ev",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "가장 저렴한 차는 단연 기아 '레이 EV'다. 경차라는 지위 덕분에 취등록세 면제, 공영주차장 및 고속도로 통행료 할인 등 경차 전용 혜택을 누릴 수 있습니다. 주행거리가 짧아서 출퇴근이나 세컨드카 용도에 맞습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "1. 내 주행 패턴 파악하기: 하루 주행 거리가 짧고 주로 도심 위주라면 레이 EV나 캐스퍼 일렉트릭 같은 저렴한 엔트리 모델이 유지비 측면에서 유리합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "국내 기준 2026년 가성비 전기차는  도심·세컨드카 용도라면 기아 레이 EV나 현대 캐스퍼 일렉트릭, 메인·가족용이나 주행거리까지 챙기려면 기아 EV3·EV5나 토레스 EVX  가 가장 현실적인 선택지로 꼽힙니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-ray": {
+      "slug": "kia-ray",
+      "mentions": 9,
+      "question_count": 2,
+      "question_slugs": [
+        "vehicles-cars-best-general",
+        "cars-first-time-buyers-ko"
+      ],
+      "category_rank": 23,
+      "previous_rank": 25,
+      "score": 118.56,
+      "genrank_entity_slug": "기아-레이",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년 기준으로 신차로 살 수 있는 경차는 기아 모닝, 기아 레이, 현대 캐스퍼 세 가지입니다. 2026년 국내에서 살 수 있는 경차는 사실상 모닝·레이·캐스퍼 셋입니다. 용도에 따라 고르면 됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년형 캐스퍼는 가격이 올랐습니다. 2026년형 캐스퍼는 모든 트림의 가격이 인상됐고, 전기차인 캐스퍼 일렉트릭은 프리미엄 2787만원, 인스퍼레이션 3137만원, 크로스 3337만원입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "넓은 공간, 캠핑, 짐 싣기 좋은 실용성 $\\rightarrow$ 기아 레이",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-avante": {
+      "slug": "hyundai-avante",
+      "mentions": 21,
+      "question_count": 5,
+      "question_slugs": [
+        "vehicles-cars-choose-general",
+        "sedans-offer-value-money-ko",
+        "cars-first-time-buyers-ko",
+        "vehicles-cars-best-general-2",
+        "sedans-buy-ko"
+      ],
+      "category_rank": 6,
+      "previous_rank": 6,
+      "score": 180.6008,
+      "genrank_entity_slug": "현대-아반떼",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "예산 아끼고 혼자·둘이 주로 탐: 아반떼 — 신차 시작가 약 2,398만 원부터. ()",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "가성비 / 첫차 | 현대 아반떼 | 2,000만 원대 | 합리적인 가격, 뛰어난 연비, 사회초년생이나 출퇴근용으로 최적",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "출퇴근용 첫 차라면 현대 아반떼, 가족과 함께 탈 중형 세단이라면 현대 쏘나타를 비교해 볼 만해요. 더 넓고 고급스러운 차를 원한다면 현대 그랜저가 선택지입니다. 예산과 주로 쓰는 용도, 선호하는 연료 타입을 알려주시면 더 알맞게 추천할 수 있어요. [1, 2, 3]",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-ioniq-5": {
+      "slug": "hyundai-ioniq-5",
+      "mentions": 20,
+      "question_count": 7,
+      "question_slugs": [
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "suvs-families-ko",
+        "electric-vehicles-offer-overall-value-ko",
+        "electric-vehicles-ko",
+        "suvs-crossovers-ko"
+      ],
+      "category_rank": 17,
+      "previous_rank": 16,
+      "score": 138.0584,
+      "genrank_entity_slug": "현대-아이오닉-5",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "현대차그룹 전용 플랫폼 차량 (아이오닉 5, 아이오닉 6, 기아 EV6 등)",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-ev-best-general",
+          "question_text": "요즘 살 만한 전기차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "4천만 원대 (성능과 실용성): 현대 아이오닉 5는 E-GMP 플랫폼 기반의 빠른 충전 성능과 넉넉한 실내 공간으로 평가받으며, 800V 고속 충전을 지원합니다. 기아 EV6는 아이오닉 5와 같은 플랫폼을 공유하면서도 스포티한 디자인과 주행 성능에 초점을 맞춘…",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-ev-best-general",
+          "question_text": "요즘 살 만한 전기차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "…공간으로 평가받으며, 800V 고속 충전을 지원합니다. 기아 EV6는 아이오닉 5와 같은 플랫폼을 공유하면서도 스포티한 디자인과 주행 성능에 초점을 맞춘 모델입니다. 장거리 위주라면 현대 아이오닉 6 롱레인지(562km, 250kW 초급속)도 후보입니다.…",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-ev6": {
+      "slug": "kia-ev6",
+      "mentions": 16,
+      "question_count": 7,
+      "question_slugs": [
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "electric-vehicles-offer-overall-value-ko",
+        "electric-vehicles-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 35,
+      "previous_rank": 39,
+      "score": 93.2402,
+      "genrank_entity_slug": "기아-ev6",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 더 뉴 EV6 롱레인지 2WD 19인치: 494km는 충전 속도와 실사용 만족도가 좋다는 평가를 받습니다. 800V 초급속 충전 시스템은 아이오닉 6에도 탑재되어 있습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "현대차그룹 전용 플랫폼 차량 (아이오닉 5, 아이오닉 6, 기아 EV6 등)",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "기아 EV6 롱레인지 : SUV와 세단의 성격을 섞은 구성에 급속 충전 성능이 강점으로 꼽혀, 휴게소 정차 시간을 줄이려는 장거리 주행에 맞아요.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-seltos": {
+      "slug": "kia-seltos",
+      "mentions": 20,
+      "question_count": 5,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "cars-first-time-buyers-ko",
+        "vehicles-suvs-best-general-2"
+      ],
+      "category_rank": 4,
+      "previous_rank": 3,
+      "score": 228.9288,
+      "genrank_entity_slug": "기아-셀토스",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "셀토스: 가성비 SUV로 자주 꼽히며, 2천만 원대 후반부터 시작하고 실내 공간이 넉넉하며 가솔린과 하이브리드를 고를 수 있고 감가 방어도 우수하다는 평가가 있습니다. 연비는 13.8km/L 수준으로 소개됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 스포티지: 가성비 중형 SUV로 함께 추천됩니다. 스포티지, 투싼, 셀토스가 현실적인 선택지로 언급됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "셀토스는 기본 트림부터 스마트 크루즈 컨트롤과 9개 에어백을 갖췄어요. 도심에서 운전하기 편한 크기와 넉넉한 적재 공간을 원한다면, 트랙스보다 한 체급 큰 셀토스가 대안입니다. [5, 6]",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-santafe": {
+      "slug": "hyundai-santafe",
+      "mentions": 28,
+      "question_count": 8,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 16,
+      "previous_rank": 22,
+      "score": 138.6343,
+      "genrank_entity_slug": "현대-싼타페",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "가족용 2~3열 중형: 현대 싼타페 하이브리드 — 출력·연비·편의사양을 함께 챙기는 패밀리 SUV 후보로 거론됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "싼타페는 2.5 가솔린 터보 익스클루시브 약 3,657만 원부터입니다. 넓은 실내와 트렁크 공간이 장점이라 캠핑이나 가족여행에 짐을 많이 싣는다면 살펴볼 만해요. [7]",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "| 4천만원대 | 중형/패밀리 | 현대 싼타페, 기아 쏘렌토 | 가족 단위 장거리 이동에 적합한 넓은 공간을 제공합니다. |",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-palisade": {
+      "slug": "hyundai-palisade",
+      "mentions": 25,
+      "question_count": 8,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 8,
+      "previous_rank": 8,
+      "score": 163.1977,
+      "genrank_entity_slug": "hyundai-palisade-2",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "중형 SUV를 고려한다면, 2022년식 기아 모하비나 2023년식 현대 팰리세이드와 같은 중고 모델을 비교해 볼 수 있습니다.[2]",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general",
+          "question_text": "SUV 추천 순위 알려줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "대형 3열: 현대 팰리세이드(가솔린/하이브리드)가 대형 SUV 대표 모델로 소개되고, 하이브리드 기준 연비는 11.2~14.1km/L 수준입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general",
+          "question_text": "SUV 추천 순위 알려줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "가족형 중형: 판매량 기준으로 쏘렌토 > 투싼 > 팰리세이드 > 산타페 > 스포티지 순이며, 투싼(2,800만), 스포티지(3,000만), 쏘렌토 노블레스(3,600만)가 추천됩니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-ev9": {
+      "slug": "kia-ev9",
+      "mentions": 18,
+      "question_count": 9,
+      "question_slugs": [
+        "vehicles-suvs-best-general",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "electric-vehicles-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 26,
+      "previous_rank": 21,
+      "score": 116.5028,
+      "genrank_entity_slug": "kia-ev9-2",
+      "quotes": [
+        {
+          "question_slug": "vehicles-suvs-best-general",
+          "question_text": "SUV 추천 순위 알려줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "대형 전기차: 기아 EV9은 대형 전기 SUV를 찾을 때 가장 먼저 놓고 보는 차로 소개되며, 3열까지 어른이 앉을 만한 공간과 조용한 실내가 강점입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "현대 아이오닉 9 2WD 19인치: 532km, 기아 EV9 롱레인지 2WD 19인치: 501km는 3열 대형 SUV가 필요할 때 고려할 만합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-ev-best-general",
+          "question_text": "요즘 살 만한 전기차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "가족용 SUV: 공간 여유와 레저 활동까지 고려하면 준중형급 기아 EV5가 안정적인 선택으로 소개됩니다. 테슬라 모델 Y RWD는 실내와 적재 공간이 넉넉해서 패밀리카로 쓰기 좋다는 평가가 있습니다. 대가족이라면 3열 시트를 갖춘 대형 SUV 기아 EV9도 있습니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-ioniq-9": {
+      "slug": "hyundai-ioniq-9",
+      "mentions": 15,
+      "question_count": 5,
+      "question_slugs": [
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-ev-best-general-2",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 43,
+      "previous_rank": 45,
+      "score": 79.1715,
+      "genrank_entity_slug": "현대-아이오닉-9",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "현대 아이오닉 9 2WD 19인치: 532km, 기아 EV9 롱레인지 2WD 19인치: 501km는 3열 대형 SUV가 필요할 때 고려할 만합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-long-distance-driving-ko",
+          "question_text": "장거리 주행에 좋은 전기차는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "| 현대 아이오닉 9 | 532km | 히트펌프 기본 탑재로 겨울철 난방 시 주행거리 감소 방어 |",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-ev-best-general-2",
+          "question_text": "전기 SUV 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "현대 아이오닉 9: 한 비교글은 현존 최장 주행거리와 최신 기술을 원한다면 아이오닉 9을 추천하며, 공인 주행거리는 532km로 적혀 있습니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-carnival": {
+      "slug": "kia-carnival",
+      "mentions": 16,
+      "question_count": 5,
+      "question_slugs": [
+        "vehicles-cars-best-general-2",
+        "suvs-families-ko",
+        "vehicles-suvs-best-general-4",
+        "vehicles-families-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 59,
+      "previous_rank": 55,
+      "score": 64.0471,
+      "genrank_entity_slug": "기아-카니발",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-best-general-2",
+          "question_text": "연비 좋은 하이브리드 세단 추천해 줘",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "| 2027 카니발 하이브리드 | 최대 14.0km/L | 4,576만 원부터 |",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general-2",
+          "question_text": "연비 좋은 하이브리드 세단 추천해 줘",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "표는 세단이 아닌 하이브리드 차량도 함께 비교한 것이에요. 쏘렌토는 중형 SUV, 카니발은 대형 다목적 차량이라 세단이 꼭 필요하다면 그랜저를 우선 살펴보세요.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-families-ko",
+          "question_text": "가족용으로 좋은 SUV는?",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "1. 자녀의 나이와 카시트 여부: 영유아가 있다면 2열 승하차가 편한 차량(카니발 또는 차체가 낮지 않은 대형 SUV)이 좋습니다. 카시트를 여러 개 설치해야 한다면 2열 폭이 넓은 쏘렌토, 싼타페, 팰리세이드 등이 유리합니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "genesis-g80": {
+      "slug": "genesis-g80",
+      "mentions": 16,
+      "question_count": 6,
+      "question_slugs": [
+        "vehicles-cars-choose-general",
+        "sedans-offer-value-money-ko",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-cars-best-general-3",
+        "vehicles-cars-best-general-4",
+        "sedans-buy-ko"
+      ],
+      "category_rank": 11,
+      "previous_rank": 7,
+      "score": 156.3651,
+      "genrank_entity_slug": "제네시스-g80",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "고급감·브랜드까지 원함: G80 — 2026년형 2.5 터보 5,978만 원부터. ()",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "프리미엄 / 수입 | 제네시스 G80 / 벤츠 E클래스 / BMW 5시리즈 | 6,000만~8,000만 원대 | 고급스러운 내·외관, 뛰어난 주행 질감과 하차감, 브랜드 가치",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "운전의 재미와 주행 감각을 원한다면: 후륜구동 기반의 제네시스 G70/G80이나 BMW 3시리즈/5시리즈가 좋은 선택지입니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-grandeur": {
+      "slug": "hyundai-grandeur",
+      "mentions": 19,
+      "question_count": 5,
+      "question_slugs": [
+        "vehicles-cars-choose-general",
+        "sedans-offer-value-money-ko",
+        "vehicles-cars-best-general-2",
+        "vehicles-cars-best-general-3",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 20,
+      "previous_rank": 19,
+      "score": 128.4743,
+      "genrank_entity_slug": "현대-그랜저",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년 9월 국내 세단 판매 1위는 그랜저, 한 달 8,898대였습니다. 예산이 넉넉하고 뒷좌석 편의를 중시한다면 고려해볼 만합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "예산과 주행 목적에 따라 최적의 선택이 달라지지만, 현재 국내 시장에서 상품성과 가성비를 종합했을 때 가장 먼저 추천하는 모델은 현대 그랜저 하이브리드입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "준대형 / 국민차 | 현대 그랜저 / 기아 K8 | 3,700만~5,200만 원대 | 압도적인 실내 공간, 우수한 승차감과 정숙성, 높은 중고차 방어율",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-k8": {
+      "slug": "kia-k8",
+      "mentions": 15,
+      "question_count": 5,
+      "question_slugs": [
+        "vehicles-cars-choose-general",
+        "sedans-offer-value-money-ko",
+        "vehicles-cars-best-general-2",
+        "vehicles-cars-best-general-3",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 18,
+      "previous_rank": 17,
+      "score": 134.9712,
+      "genrank_entity_slug": "기아-k8",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "준대형 / 국민차 | 현대 그랜저 / 기아 K8 | 3,700만~5,200만 원대 | 압도적인 실내 공간, 우수한 승차감과 정숙성, 높은 중고차 방어율",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "유지비와 연비가 최우선이라면: 출퇴근 거리가 길다면 하이브리드 모델(그랜저, K8, 쏘나타 등)을 선택하는 것이 장기적으로 유리합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "뒷좌석에 가족을 자주 태운다면: 2열 공간과 승차감이 뛰어난 준대형급(그랜저, K8) 이상을 권장합니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-k5": {
+      "slug": "kia-k5",
+      "mentions": 16,
+      "question_count": 5,
+      "question_slugs": [
+        "vehicles-cars-choose-general",
+        "sedans-offer-value-money-ko",
+        "cars-first-time-buyers-ko",
+        "vehicles-cars-best-general-2",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 28,
+      "previous_rank": 27,
+      "score": 110.5459,
+      "genrank_entity_slug": "기아-k5",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "K5는 스포티한 디자인과 역동적인 주행 성능을 원하는 분께 맞습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "패밀리 / 중형 | 기아 K5 / 현대 쏘나타 | 2,800만~3,800만 원대 | 넉넉한 실내 공간, 무난한 유지비, 하이브리드 선택 시 높은 효율",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "기아 K5는 쏘나타와 같은 중형 세단이라 두 차를 함께 비교해 볼 만해요. 더 넓은 실내를 원한다면 기아 K8, 고급 세단을 원한다면 제네시스 G80도 선택지입니다. [5, 6]",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-sonata": {
+      "slug": "hyundai-sonata",
+      "mentions": 16,
+      "question_count": 6,
+      "question_slugs": [
+        "vehicles-cars-choose-general",
+        "sedans-offer-value-money-ko",
+        "cars-first-time-buyers-ko",
+        "vehicles-cars-best-general-2",
+        "sedans-buy-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 38,
+      "previous_rank": 35,
+      "score": 89.1251,
+      "genrank_entity_slug": "현대-쏘나타",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "쏘나타는 중형 세단답게 모든 면에서 더 여유로운 공간을 제공하고, 하이브리드 모델은 장거리 연비 면에서도 장점이 있습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "용도에 따라 다른데, 무난하게 하나만 고르면 쏘나타 하이브리드부터 시승해보세요. 출퇴근과 가족용을 두루 쓰기 좋고, 세단다운 승차감도 챙길 수 있어요.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-choose-general",
+          "question_text": "세단 사려는데 어떤 차가 좋아?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "출퇴근 + 가족용 균형: 쏘나타 하이브리드 — 약 3,328만 원부터. ()",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-niro-hybrid": {
+      "slug": "kia-niro-hybrid",
+      "mentions": 18,
+      "question_count": 10,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "cars-first-time-buyers-ko",
+        "vehicles-cars-best-general-2",
+        "vehicles-suvs-best-general-2",
+        "vehicles-ev-best-general-2",
+        "vehicles-ev-best-general-4",
+        "electric-vehicles-ko"
+      ],
+      "category_rank": 13,
+      "previous_rank": 13,
+      "score": 147.7654,
+      "genrank_entity_slug": "기아-니로-하이브리드",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 니로 하이브리드: 연비 20.8km/L로 연비 우선이라면 유력한 선택지로 소개됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general",
+          "question_text": "SUV 추천 순위 알려줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "연비 중시 (소형·준중형): 2026년 11월 판매 중인 SUV 중 공인 복합연비가 가장 높은 차는 기아 니로 하이브리드(20.2km/L)이고, 현대 코나 하이브리드(19.8km/L)와 기아 셀토스 하이브리드(19.5km/L)가 뒤를 잇습니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general",
+          "question_text": "SUV 추천 순위 알려줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "3. 기아 니로 하이브리드: 연비 1위 모델로, 연비 우선 구매자에게 적합합니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-morning": {
+      "slug": "kia-morning",
+      "mentions": 10,
+      "question_count": 2,
+      "question_slugs": [
+        "vehicles-cars-best-general",
+        "cars-first-time-buyers-ko"
+      ],
+      "category_rank": 14,
+      "previous_rank": 14,
+      "score": 147.562,
+      "genrank_entity_slug": "기아-모닝",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년 기준으로 신차로 살 수 있는 경차는 기아 모닝, 기아 레이, 현대 캐스퍼 세 가지입니다. 2026년 국내에서 살 수 있는 경차는 사실상 모닝·레이·캐스퍼 셋입니다. 용도에 따라 고르면 됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "가장 저렴합니다. 모닝(2027년형) 시작가는 1,421만 원(트렌디)입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "google/gemini-3.5-flash-lite",
+          "model_label": "gemini-3.5-flash-lite",
+          "quote": "3. 뛰어난 가성비와 부담 없는 출퇴근용: 기아 모닝 (Morning)",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-casper": {
+      "slug": "hyundai-casper",
+      "mentions": 10,
+      "question_count": 3,
+      "question_slugs": [
+        "vehicles-cars-best-general",
+        "cars-first-time-buyers-ko",
+        "vehicles-suvs-best-general-2"
+      ],
+      "category_rank": 21,
+      "previous_rank": 20,
+      "score": 123.2262,
+      "genrank_entity_slug": "캐스퍼",
+      "quotes": [
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년 기준으로 신차로 살 수 있는 경차는 기아 모닝, 기아 레이, 현대 캐스퍼 세 가지입니다. 2026년 국내에서 살 수 있는 경차는 사실상 모닝·레이·캐스퍼 셋입니다. 용도에 따라 고르면 됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "안전 사양이 강합니다. 캐스퍼는 기본 트림부터 ADAS가 풀세트로 제공됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-cars-best-general",
+          "question_text": "경차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2026년형 캐스퍼는 가격이 올랐습니다. 2026년형 캐스퍼는 모든 트림의 가격이 인상됐고, 전기차인 캐스퍼 일렉트릭은 프리미엄 2787만원, 인스퍼레이션 3137만원, 크로스 3337만원입니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "kia-sportage": {
+      "slug": "kia-sportage",
+      "mentions": 19,
+      "question_count": 7,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "suvs-families-ko",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 22,
+      "previous_rank": 23,
+      "score": 121.6558,
+      "genrank_entity_slug": "기아-스포티지",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 스포티지: 가성비 중형 SUV로 함께 추천됩니다. 스포티지, 투싼, 셀토스가 현실적인 선택지로 언급됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "신차 기준으로 한 대만 고르라면 기아 스포티지 가솔린을 추천해요. 차급·공간·기본 편의사양을 두루 갖췄고, 공식 시작가는 2,944만 원입니다. 옵션을 더하면 실구매가는 올라가니 견적은 꼭 확인하세요. ()",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "구매 예산을 최대한 낮추고 싶으면: 티볼리도 비교해 볼 만해요. 다만 차급과 사양을 스포티지·투싼과 직접 비교해 보세요. ()",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-tucson": {
+      "slug": "hyundai-tucson",
+      "mentions": 19,
+      "question_count": 7,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "suvs-families-ko",
+        "vehicles-families-ko",
+        "suvs-crossovers-ko",
+        "vehicles-best-general-2"
+      ],
+      "category_rank": 31,
+      "previous_rank": 30,
+      "score": 102.9558,
+      "genrank_entity_slug": "현대-투싼",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "현대 투싼: 2026년 11월 기준 정가 3,140만 원부터 시작하며, 하이브리드 모델도 있습니다. 한 자료에서는 3천만 원 초중반대에서 스마트 크루즈 컨트롤, 차로 유지 보조 등 다양한 ADAS 기능을 누릴 수 있다고 평가합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "기아 스포티지: 가성비 중형 SUV로 함께 추천됩니다. 스포티지, 투싼, 셀토스가 현실적인 선택지로 언급됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "출퇴근·도심 위주라면 셀토스나 트랙스 크로스오버, 장거리나 연료비 절감을 중시하면 하이브리드 모델(투싼, 니로, 토레스)이 적합합니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-kona": {
+      "slug": "hyundai-kona",
+      "mentions": 24,
+      "question_count": 13,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "vehicles-suvs-best-general-3",
+        "cars-first-time-buyers-ko",
+        "electric-cars-long-distance-driving-ko",
+        "vehicles-suvs-best-general-2",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "vehicles-ev-best-general-4",
+        "electric-vehicles-offer-overall-value-ko",
+        "electric-vehicles-ko",
+        "suvs-crossovers-ko"
+      ],
+      "category_rank": 30,
+      "previous_rank": 28,
+      "score": 103.876,
+      "genrank_entity_slug": "현대-코나",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "중고차 고려: 차량 가격 부담이 크다면, 중고 전기차 시장에서 아이오닉, 코나, 니로 EV 등을 고려해볼 수 있습니다.[3] [8]",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/naver-ai-overview",
+          "model_label": "naver-ai-overview",
+          "quote": "| 2천만원대 | 소형/가성비 | 기아 셀토스, 현대 코나 | 도심 주행에 유리하며 경제적입니다. |",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general",
+          "question_text": "SUV 추천 순위 알려줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "연비 중시 (소형·준중형): 2026년 11월 판매 중인 SUV 중 공인 복합연비가 가장 높은 차는 기아 니로 하이브리드(20.2km/L)이고, 현대 코나 하이브리드(19.8km/L)와 기아 셀토스 하이브리드(19.5km/L)가 뒤를 잇습니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "hyundai-venue": {
+      "slug": "hyundai-venue",
+      "mentions": 4,
+      "question_count": 2,
+      "question_slugs": [
+        "cars-first-time-buyers-ko",
+        "vehicles-suvs-best-general-2"
+      ],
+      "category_rank": 61,
+      "previous_rank": 78,
+      "score": 63.8477,
+      "genrank_entity_slug": "현대-베뉴",
+      "quotes": [
+        {
+          "question_slug": "cars-first-time-buyers-ko",
+          "question_text": "생애 첫 차로 좋은 승용차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "2,000만 원대 / 소형 SUV: 현대 베뉴는 높은 시야와 안전사양이 장점이고, 기아 셀토스는 공간과 디자인이 강점입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general-2",
+          "question_text": "소형 SUV 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "현대 베뉴: 판매 중인 소형 SUV 가운데 가장 저렴한 편입니다. 2026년 11월 겟차 DB 기준 가장 싼 소형 SUV는 현대 베뉴(1,994만원부터)입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-suvs-best-general-2",
+          "question_text": "소형 SUV 추천해 줘",
+          "model_id": "serpapi/naver-ai-mode",
+          "model_label": "naver-ai-mode",
+          "quote": "구매 비용을 우선하면 현대 베뉴, 공간과 SUV 스타일을 중시하면 기아 셀토스, 높은 연비를 원하면 기아 니로 하이브리드를 추천해요. 베뉴는 1,994만 원부터, 셀토스는 2,512만 원부터 시작하며, 니로 하이브리드는 세제 혜택 적용 후 2,927만 원부터…",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "volvo-ex30": {
+      "slug": "volvo-ex30",
+      "mentions": 11,
+      "question_count": 6,
+      "question_slugs": [
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-2",
+        "vehicles-ev-best-general-3",
+        "vehicles-ev-best-general-4",
+        "vehicles-suvs-best-general-5",
+        "electric-vehicles-offer-overall-value-ko"
+      ],
+      "category_rank": 24,
+      "previous_rank": 24,
+      "score": 117.2994,
+      "genrank_entity_slug": "볼보-ex30",
+      "quotes": [
+        {
+          "question_slug": "vehicles-ev-best-general-2",
+          "question_text": "전기 SUV 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "볼보 EX30: 프리미엄 브랜드 특유의 경험과 안전성을 갖춘 소형 전기 SUV입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-ev-best-general-2",
+          "question_text": "전기 SUV 추천해 줘",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "소형 입문·가성비를 노리면 → 기아 EV3, 볼보 EX30, BYD 씨라이언 7",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "vehicles-ev-best-general-3",
+          "question_text": "수입 전기차 추천해 줘",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "볼보 EX30: 소형 SUV이고, 프리미엄 안전 기술과 감각적 디자인이 강점입니다.",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "chevrolet-trax": {
+      "slug": "chevrolet-trax",
+      "mentions": 13,
+      "question_count": 5,
+      "question_slugs": [
+        "suvs-offer-value-price-ko",
+        "vehicles-suvs-best-general",
+        "cars-first-time-buyers-ko",
+        "vehicles-suvs-best-general-2",
+        "suvs-crossovers-ko"
+      ],
+      "category_rank": 25,
+      "previous_rank": 32,
+      "score": 116.7127,
+      "genrank_entity_slug": "쉐보레-트랙스-크로스오버",
+      "quotes": [
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "쉐보레 트랙스 크로스오버: LS 트림 2,155만 원부터 시작해 소형 SUV 중 가장 낮은 진입 가격을 제공한다고 소개됩니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "출퇴근·도심 위주라면 셀토스나 트랙스 크로스오버, 장거리나 연료비 절감을 중시하면 하이브리드 모델(투싼, 니로, 토레스)이 적합합니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "suvs-offer-value-price-ko",
+          "question_text": "가성비 좋은 SUV는?",
+          "model_id": "serpapi/google-ai-overview",
+          "model_label": "google-ai-overview",
+          "quote": "한국 시장 기준으로 가성비 좋은 SUV는  소형·준중형에서는 쉐보레 트랙스 크로스오버",
+          "week_start": "2026-12-20"
+        }
+      ]
+    },
+    "byd-dolphin": {
+      "slug": "byd-dolphin",
+      "mentions": 14,
+      "question_count": 5,
+      "question_slugs": [
+        "electric-cars-offer-value-money-ko",
+        "vehicles-ev-best-general",
+        "vehicles-ev-best-general-3",
+        "vehicles-ev-best-general-4",
+        "electric-vehicles-offer-overall-value-ko"
+      ],
+      "category_rank": 12,
+      "previous_rank": 12,
+      "score": 154.4635,
+      "genrank_entity_slug": "byd-dolphin",
+      "quotes": [
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "anthropic/claude-haiku-5.5",
+          "model_label": "claude-haiku-5.5",
+          "quote": "BYD 돌핀은 2천만 원대 초·중반 수준으로 소개되며, 첫 전기차 입문자에게 권할 만하다는 평가입니다.",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "초기 차값을 가장 낮추고 싶다면: BYD 돌핀 — 보조금 전 가격 2,450만 원부터, 기본형 인증 주행거리는 307km입니다. 가격 경쟁력은 매력적이지만, 계약 전 보조금 대상 여부와 거주지 서비스망·보험료·중고차 가치도 함께 확인하는 게 좋아요. ()",
+          "week_start": "2026-12-20"
+        },
+        {
+          "question_slug": "electric-cars-offer-value-money-ko",
+          "question_text": "가성비 좋은 전기차는?",
+          "model_id": "openai/gpt-6-luna",
+          "model_label": "gpt-6-luna",
+          "quote": "간단히 정리하면: 시내 단거리·최저 예산은 캐스퍼나 돌핀, 한 대로 두루 쓰려면 EV3예요. 실제 구매가는 거주 지역 보조금과 남은 예산에 따라 달라지니, 계약 전에 무공해차 통합누리집에서 차종별·지역별 금액을 확인하세요. ()",
+          "week_start": "2026-12-20"
+        }
+      ]
+    }
+  }
+}

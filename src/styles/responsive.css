@@ -1,0 +1,133 @@
+/* Responsive rules verified across 320 / 360 / 375 / 390 / 412 / 430 / 1280px */
+@media (max-width: 430px) {
+  .page-shell {
+    padding: 8px 12px 44px;
+  }
+  .site-header-inner {
+    padding: 6px 12px;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .brand-mark {
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+  .site-nav {
+    gap: 8px;
+    font-size: 0.74rem;
+    white-space: nowrap;
+  }
+  .site-nav a {
+    min-height: 32px;
+  }
+  .hero-compact {
+    margin-bottom: 6px;
+  }
+  .hero-title {
+    font-size: 1.24rem;
+  }
+  .hero-sub {
+    font-size: 0.79rem;
+    margin-top: 2px;
+  }
+  .door-scene-root {
+    gap: 8px;
+  }
+  .asphalt-svg {
+    max-height: 222px;
+  }
+  .stage-toolbar {
+    padding: 6px 10px;
+    font-size: 0.74rem;
+  }
+  .stage-btn {
+    min-height: 32px;
+    padding: 4px 8px;
+    font-size: 0.74rem;
+  }
+  .verdict-strip {
+    padding: 8px 11px;
+  }
+  .verdict-headline {
+    font-size: 0.96rem;
+  }
+  .verdict-detail {
+    font-size: 0.8rem;
+  }
+  .verdict-caveat {
+    font-size: 0.72rem;
+    margin-top: 3px;
+  }
+  .madlibs-box {
+    padding: 9px 11px;
+  }
+  .madlibs-sentence {
+    font-size: 0.88rem;
+    line-height: 1.95;
+  }
+  .inline-select {
+    font-size: 0.82rem;
+    padding: 2px 5px;
+    min-height: 32px;
+  }
+  .bay-step-btn,
+  .bay-input {
+    height: 32px;
+  }
+  .preset-chips {
+    margin-top: 6px;
+    gap: 5px;
+  }
+  .preset-chip {
+    min-height: 30px;
+    padding: 3px 8px;
+    font-size: 0.74rem;
+  }
+  .btn-primary,
+  .btn-secondary {
+    flex: 1 1 auto;
+    font-size: 0.84rem;
+    padding: 0 11px;
+  }
+  .ledger-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 360px) {
+  .page-shell {
+    padding: 8px 10px 40px;
+  }
+  .hero-title {
+    font-size: 1.24rem;
+  }
+  .stage-toolbar {
+    padding: 6px 8px;
+  }
+  .stage-btn {
+    padding: 5px 8px;
+    font-size: 0.74rem;
+  }
+  .madlibs-box {
+    padding: 10px;
+  }
+  .madlibs-sentence {
+    font-size: 0.87rem;
+  }
+  .bay-input {
+    width: 44px;
+  }
+  .bay-step-btn {
+    width: 28px;
+  }
+}
+
+@media (min-width: 768px) {
+  .page-shell {
+    padding: 20px 20px 64px;
+  }
+  .asphalt-svg {
+    max-height: 310px;
+  }
+}

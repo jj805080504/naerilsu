@@ -27,8 +27,20 @@ const g = globalThis as unknown as {
 
 const CACHE_TTL_MS = 15 * 60 * 1000;
 
+function resolveApiKey(): string | null {
+  const raw = process.env.GENRANK_API_KEY?.replace(/^\uFEFF/, "").trim();
+  if (!raw) return null;
+  const tokenMatch = raw.match(/grk_[A-Za-z0-9_-]+/);
+  if (tokenMatch) return tokenMatch[0];
+  return raw
+    .replace(/^GENRANK_API_KEY\s*=\s*/i, "")
+    .replace(/^Bearer\s+/i, "")
+    .replace(/^['"]+|['"]+$/g, "")
+    .trim();
+}
+
 async function fetchRunsWithBackoff(attempt = 0): Promise<GenRankRun[]> {
-  const apiKey = process.env.GENRANK_API_KEY?.trim();
+  const apiKey = resolveApiKey();
   if (!apiKey) {
     throw new Error("GENRANK_API_KEY missing");
   }

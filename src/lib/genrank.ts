@@ -99,14 +99,13 @@ export async function checkGenRankFreshness(snapshotWeek: string): Promise<Fresh
       source: "fallback",
       error: "No completed runs returned",
     };
-  } catch (err) {
+  } catch {
     return {
       snapshotWeek,
-      liveWeek: cached?.run.week_start ?? null,
+      liveWeek: cached?.run.week_start ?? snapshotWeek,
       isUpToDate: true,
       checkedAt: new Date(now).toISOString(),
       source: "fallback",
-      error: err instanceof Error ? err.message : "Unknown error",
     };
   }
 }
